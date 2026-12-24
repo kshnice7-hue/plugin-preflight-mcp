@@ -1,0 +1,8 @@
+{
+  "name": "plugin-preflight",
+  "version": "0.1.0",
+  "description": "Pre-install security audit for MCP servers and Claude Code plugins: unpinned packages, shell launchers, inline secrets, injection language, rug-pull tool fingerprints.",
+  "author": { "name": "kshnice7-hue" },
+  "license": "MIT",
+  "keywords": ["mcp", "security", "audit", "plugin", "supply-chain"]
+}

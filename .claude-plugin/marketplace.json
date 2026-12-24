@@ -1,0 +1,7 @@
+{
+  "name": "plugin-preflight-marketplace",
+  "owner": { "name": "kshnice7-hue" },
+  "plugins": [
+    { "name": "plugin-preflight", "source": "./", "description": "Audit MCP servers and plugins before installing them." }
+  ]
+}

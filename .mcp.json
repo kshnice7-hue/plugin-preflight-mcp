@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "plugin-preflight": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/bin/plugin-preflight.js"]
+    }
+  }
+}

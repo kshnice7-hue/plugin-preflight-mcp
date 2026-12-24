@@ -1,0 +1,12 @@
+{
+  "name": "plugin-preflight-mcp",
+  "version": "0.1.0",
+  "description": "Audit MCP servers and Claude Code plugins before installing: unpinned packages, shell launchers, inline secrets, injection language, rug-pull fingerprints. MCP server + CLI, zero dependencies.",
+  "bin": { "plugin-preflight": "bin/plugin-preflight.js" },
+  "main": "src/lib.js",
+  "files": ["bin", "src", "skills", ".claude-plugin", ".mcp.json", "glama.json", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/lib.test.js", "start": "node bin/plugin-preflight.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "mcp-server", "claude-code", "plugin", "security", "audit", "supply-chain"],
+  "license": "MIT"
+}
