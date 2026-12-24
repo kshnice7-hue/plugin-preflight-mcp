@@ -1,5 +1,7 @@
 # Plugin Preflight MCP
 
+[![Glama](https://img.shields.io/badge/Glama-MCP%20server-blue)](https://glama.ai/mcp/servers/kshnice7-hue/plugin-preflight-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 **Audit MCP servers and Claude Code plugins *before* you install them.**
 
 Installing an MCP server means running a stranger's code with your credentials, on your machine, inside your agent. Plugin Preflight is the checkpoint before that: one call returns a 0–100 score, a letter grade, every finding with a concrete fix, and a plain install / don't-install verdict. Zero dependencies, no API key.
@@ -58,3 +60,9 @@ Static analysis only. A clean score means "no known red flags", not "safe". It c
 ## License
 
 MIT
+
+## More from the same toolbox
+
+- [Plugin Preflight](https://github.com/kshnice7-hue/plugin-preflight-mcp) — audit MCP servers and plugins before you install them
+- [GroundTruth](https://github.com/kshnice7-hue/groundtruth-mcp) — verify package versions, URLs, DNS, and time instead of guessing
+- [AI Visibility Audit](https://github.com/kshnice7-hue/ai-visibility-audit-mcp) — is your site ready to be cited by AI search?
